@@ -7,6 +7,7 @@ public class Main {
         list.addFirst("Hamas");
         list.addFirst("Mariam");
         list.addFirst("Rahaf");
+
         list.removeFirst();
         list.display();
 
